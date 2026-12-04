@@ -3,9 +3,6 @@
   <img width="75%" src="assets/screenshot.png">
 </p>
 
-## Font to Use
-- Use [JetBrains Mono](https://www.jetbrains.com/lp/mono/) for best experience
-
 ## About the Theme
 Quillcode exists as a theme dedicated to people who engage logically and verbally at the same level since it serves writers who pen out thoughts before making them exact. The theme reflects the essence of peaceful mental processing along with nocturnal writing tasks alongside the long-standing relationship between thought-driven work and structured organization. Writers and coders have found a common ground in this environment that allows them to annotate their thoughts with order while seeking beauty in well-placed language.
 
